@@ -1,73 +1,25 @@
-# 🎮 Game Programming Projects
+# 2D and 3D game programming with Python
 
-This repository contains multiple game development projects built using Python, exploring both **2D and 3D game development**.
+A learning project that brings together two Python role-playing game experiments: a 2D RPG and a 3D RPG prototype. The repository contains gameplay modules, assets, and separate project folders.
 
----
+## Repository contents
 
-# 🕹️ Project 1: RPG Game 2D (Pygame)
+- `RPG_game-2D/` — 2D RPG source, game assets and gameplay modules.
+- `RPG-Game-3D/` — 3D RPG prototype.
+- `2D-Game.gif` and `3D-Game.gif` — project previews.
 
-## 📌 Overview
+## Technologies
 
-RPG Game 2D is a simple 2D RPG-style game developed using Python and the Pygame library.  
-It focuses on learning the fundamentals of game development such as movement, shooting, and collision detection.
+Python, Pygame (2D project)
 
----
+## Run locally
 
-## 🚀 Features
+Review the README files inside `RPG_game-2D/` and `RPG-Game-3D/` for project-specific setup. Install the dependencies listed by each project before running its `main.py`. The 2D game includes modules for the player, enemies, combat, inventory, map, and settings.
 
-### 🧍 Player System
-* Smooth 2D movement
-* Simple controls
-* Collision handling
+## Notes
 
-### 🔫 Shooting System
-* Bullet mechanics
-* Collision with enemies
-* Basic damage system
+This repository is a learning and development project. Refer to the source code and project-specific documentation for exact dependencies, configuration, and implementation details.
 
-### 👾 Enemy System
-* Simple enemy behavior
-* Movement and interaction
-* Health and death system
+## Author
 
-### 🎮 Game Mechanics
-* Game loop
-* Collision detection
-* Basic environment
-
----
-
-## 🛠️ Technologies
-
-* Python 3
-* Pygame
-
----
-
-## ▶️ How to Run
-
-```bash
-pip install pygame
-python main.py
-
----
-
-## 📈 Future Improvements
-
-* Ammo & reload system
-* Advanced enemy AI
-* Sound effects (guns, footsteps)
-* Real 3D weapon models
-* Inventory system
-
----
-
-## 👨‍💻 Author
-
-Developed by **Aymen ELyaakoubi**
-
----
-
-## ⭐ Support
-
-If you like this project, feel free to star ⭐ the repository!
+Aymen ELYAAKOUBI · [GitHub](https://github.com/Aymen-ELYAAKOUBI)
