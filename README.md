@@ -14,7 +14,7 @@ Python, Pygame (2D project)
 
 ## Run locally
 
-Review the README files inside `RPG_game-2D/` and `RPG-Game-3D/` for project-specific setup. Install the dependencies listed by each project before running its `main.py`. The 2D game includes modules for the player, enemies, combat, inventory, map, and settings.
+2D: open `RPG_game-2D/RPG_game-2D/`, install Pygame with `python -m pip install pygame`, then run `python main.py`. 3D: open `RPG-Game-3D/Main-3D/`, install Ursina with `python -m pip install ursina`, then run `python main.py`. Run each command from the directory containing that project's `main.py`. The 2D game contains modules for the player, enemies, combat, a basic inventory prototype, map, and settings. The inventory module is not yet connected to the main gameplay loop.
 
 ## Notes
 
