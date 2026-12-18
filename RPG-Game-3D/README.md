@@ -86,4 +86,4 @@ Developed by **Aymen ELyaakoubi**
 ## ⭐ Support
 
 If you like this project, feel free to star ⭐ the repository!
-we still programming on it.....
+**Development status:** prototype under active development. Features and controls may change as the project evolves.
