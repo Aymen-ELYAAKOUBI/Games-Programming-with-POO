@@ -48,7 +48,7 @@ The project focuses on learning game development fundamentals such as movement, 
 * Advanced enemy AI
 * Sound effects (guns, footsteps)
 * Real 3D weapon models
-* Inventory system
+* Integrate and expand the existing basic `inventory.py` module into the main gameplay loop
 
 ---
 
@@ -63,5 +63,8 @@ Developed by **Aymen ELyaakoubi**
 If you like this project, feel free to star ⭐ the repository!
 
 
-pip install pygame
+```bash
+python -m pip install pygame
+cd RPG_game-2D
 python main.py
+```
